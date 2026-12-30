@@ -2,7 +2,7 @@
 Contributors: digitizers, benkalsky
 Tags: activity log, audit log, ai, rest api, wp-cli
 Requires at least: 5.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.2
 Stable tag: 1.2.2
 License: GPLv2 or later
